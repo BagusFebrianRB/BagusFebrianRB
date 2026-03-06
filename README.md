@@ -1,5 +1,12 @@
 # 💫 About Me:
-Hi there 👋<br><br>I'm **Bagus Febrian**, a developer who enjoys building things for the web and exploring new technologies.<br><br>Currently focusing on **frontend development** while still enjoying working across the stack. I like turning ideas into simple, clean, and useful interfaces.<br><br>🚀 About Me<br>- 💻 Web developer who loves building modern web apps<br>- 🎨 Interested in **frontend development & data visualization**<br>- 🧠 Always curious about how systems work behind the scenes<br>- 📚 Currently learning **React, TypeScript, and modern frontend tools**<br>- 🌱 Always trying to improve my coding skills and development workflow<br><br>## 🌐 Portfolio<br>Check out my portfolio:  <br>👉 https://bagusfebrian.vercel.app<br><br>## 📫 Reach Me<br>- Email: bagusfebrian67@gmail.com
+Hi there 👋<br><br>I'm **Bagus Febrian**, a developer who enjoys building things for the web and exploring new technologies.<br><br>Currently focusing on **frontend development** while still enjoying working across the stack. I like turning ideas into simple, clean, and useful interfaces.<br><br>🚀 About Me<br>- 💻 Web developer who loves building modern web apps<br>- 🎨 Interested in **frontend development & data visualization**<br>- 🧠 Always curious about how systems work behind the scenes<br>- 📚 Currently learning **React, TypeScript, and modern frontend tools**<br>- 🌱 Always trying to improve my coding skills and development workflow
+
+### 🌐 Portfolio
+Check out my portfolio:  
+https://bagusfebrian.vercel.app
+
+### 📫 Reach Me
+Email: bagusfebrian67@gmail.com
 
 
 ## 🌐 Socials:
